@@ -1,0 +1,2 @@
+# nuro
+mənim ilk layihəm
